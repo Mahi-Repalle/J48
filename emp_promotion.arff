@@ -1,0 +1,18 @@
+@relation emp_promotion
+
+@attribute department {HR,Sales,Finance,IT}
+@attribute education {HighSchool,Bachelors,Masters}
+@attribute performance {Low,Medium,High}
+@attribute promoted {Yes,No}
+
+@data
+Sales,Bachelors,High,Yes
+HR,HighSchool,Low,No
+IT,Masters,High,Yes
+Finance,Bachelors,Medium,No
+Sales,Masters,Medium,Yes
+IT,Bachelors,Low,No
+HR,Bachelors,Medium,Yes
+Finance,HighSchool,Low,No
+Sales,HighSchool,High,Yes
+IT,Bachelors,Medium,No
